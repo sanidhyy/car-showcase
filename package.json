@@ -28,14 +28,14 @@
     "@headlessui/react": "^2.2.9",
     "next": "16.4.6",
     "next-pwa": "^5.6.0",
-    "react": "^19.2.4",
+    "react": "^19.3.1",
     "react-dom": "^19.2.4",
     "server-only": "^0.0.1"
   },
   "devDependencies": {
     "@types/next-pwa": "^5.6.9",
     "@types/node": "^26.6.6",
-    "@types/react": "^19.2.14",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.2.3",
     "autoprefixer": "^10.6.2",
     "postcss": "^8",

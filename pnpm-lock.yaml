@@ -13,10 +13,10 @@ importers:
         version: 2.2.10(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       next:
         specifier: 16.4.6
-        version: 16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.6)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        version: 16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       next-pwa:
         specifier: ^5.6.0
-        version: 5.6.0(@babel/core@7.29.7(supports-color@8.1.1))(next@16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.6)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(postcss@8.5.28)(supports-color@8.1.1)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6)))
+        version: 5.6.0(@babel/core@7.29.7(supports-color@8.1.1))(next@16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(postcss@8.5.28)(supports-color@8.1.1)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12)))
       react:
         specifier: ^19.2.4
         version: 19.3.0
@@ -31,8 +31,8 @@ importers:
         specifier: ^5.6.9
         version: 5.6.9(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)
       '@types/node':
-        specifier: ^26.6.6
-        version: 26.6.6
+        specifier: ^26.6.12
+        version: 26.6.12
       '@types/react':
         specifier: ^19.2.14
         version: 19.3.0
@@ -996,8 +996,8 @@ packages:
   '@types/next-pwa@5.6.9':
     resolution: {integrity: sha512-KcymH+MtFYB5KVKIOH1DMqd0wUb8VLCxzHtsaRQQ7S8sGOaTH24Lo2vGZf6/0Ok9e+xWCKhqsSt6cgDJTk91Iw==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/react-dom@19.3.0':
     resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
@@ -3652,7 +3652,7 @@ snapshots:
   '@types/glob@7.2.0':
     dependencies:
       '@types/minimatch': 6.0.0
-      '@types/node': 26.6.6
+      '@types/node': 26.6.12
 
   '@types/json-schema@7.0.15': {}
 
@@ -3662,7 +3662,7 @@ snapshots:
 
   '@types/next-pwa@5.6.9(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)':
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.12
       '@types/react': 19.3.0
       '@types/react-dom': 19.3.0(@types/react@19.3.0)
       next: 13.5.11(@babel/core@7.29.7(supports-color@8.1.1))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -3677,7 +3677,7 @@ snapshots:
       - sass
       - supports-color
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -3691,7 +3691,7 @@ snapshots:
 
   '@types/resolve@1.17.1':
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.12
 
   '@types/trusted-types@2.0.7': {}
 
@@ -3859,14 +3859,14 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  babel-loader@8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))):
+  babel-loader@8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))):
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       find-cache-dir: 3.3.2
       loader-utils: 2.0.4
       make-dir: 3.1.0
       schema-utils: 2.7.1
-      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))
+      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))
 
   babel-plugin-polyfill-corejs2@0.4.17(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
@@ -3970,10 +3970,10 @@ snapshots:
 
   chrome-trace-event@1.0.4: {}
 
-  clean-webpack-plugin@4.0.0(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))):
+  clean-webpack-plugin@4.0.0(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))):
     dependencies:
       del: 4.1.1
-      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))
+      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))
 
   client-only@0.0.1: {}
 
@@ -4510,13 +4510,13 @@ snapshots:
 
   jest-worker@26.6.2:
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.12
       merge-stream: 2.0.0
       supports-color: 7.2.0
 
   jest-worker@27.5.1:
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.12
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
@@ -4597,16 +4597,16 @@ snapshots:
     dependencies:
       brace-expansion: 2.1.7
 
-  minimizer-webpack-plugin@5.10.1(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))):
+  minimizer-webpack-plugin@5.10.1(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.2
-      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))
+      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))
     optionalDependencies:
       postcss: 8.5.28
-      sharp: 0.35.5(@types/node@26.6.6)
+      sharp: 0.35.5(@types/node@26.6.12)
 
   ms@2.1.3: {}
 
@@ -4618,14 +4618,14 @@ snapshots:
 
   nanoid@3.3.19: {}
 
-  next-pwa@5.6.0(@babel/core@7.29.7(supports-color@8.1.1))(next@16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.6)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(postcss@8.5.28)(supports-color@8.1.1)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))):
+  next-pwa@5.6.0(@babel/core@7.29.7(supports-color@8.1.1))(next@16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(postcss@8.5.28)(supports-color@8.1.1)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))):
     dependencies:
-      babel-loader: 8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6)))
-      clean-webpack-plugin: 4.0.0(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6)))
+      babel-loader: 8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12)))
+      clean-webpack-plugin: 4.0.0(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12)))
       globby: 11.1.0
-      next: 16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.6)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      terser-webpack-plugin: 5.6.1(postcss@8.5.28)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6)))
-      workbox-webpack-plugin: 6.6.0(supports-color@8.1.1)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6)))
+      next: 16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      terser-webpack-plugin: 5.6.1(postcss@8.5.28)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12)))
+      workbox-webpack-plugin: 6.6.0(supports-color@8.1.1)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12)))
       workbox-window: 6.6.0
     transitivePeerDependencies:
       - '@babel/core'
@@ -4670,7 +4670,7 @@ snapshots:
       - '@babel/core'
       - babel-plugin-macros
 
-  next@16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.6)(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
+  next@16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
     dependencies:
       '@next/env': 16.4.6
       '@swc/helpers': 0.5.23
@@ -4689,7 +4689,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.4.6
       '@next/swc-win32-arm64-msvc': 16.4.6
       '@next/swc-win32-x64-msvc': 16.4.6
-      sharp: 0.35.5(@types/node@26.6.6)
+      sharp: 0.35.5(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@babel/core'
       - '@types/node'
@@ -5010,7 +5010,7 @@ snapshots:
       es-errors: 1.3.0
       es-object-atoms: 1.1.2
 
-  sharp@0.35.5(@types/node@26.6.6):
+  sharp@0.35.5(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -5041,7 +5041,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.5
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
-      '@types/node': 26.6.6
+      '@types/node': 26.6.12
     optional: true
 
   side-channel-list@1.0.1:
@@ -5219,13 +5219,13 @@ snapshots:
       type-fest: 0.16.0
       unique-string: 2.0.0
 
-  terser-webpack-plugin@5.6.1(postcss@8.5.28)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))):
+  terser-webpack-plugin@5.6.1(postcss@8.5.28)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.2
-      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))
+      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))
     optionalDependencies:
       postcss: 8.5.28
 
@@ -5354,7 +5354,7 @@ snapshots:
 
   webpack-sources@3.5.1: {}
 
-  webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6)):
+  webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12)):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -5368,7 +5368,7 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.10.1(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6)))
+      minimizer-webpack-plugin: 5.10.1(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12)))
       schema-utils: 4.5.0
       tapable: 2.3.3
       watchpack: 2.5.2
@@ -5540,12 +5540,12 @@ snapshots:
 
   workbox-sw@6.6.0: {}
 
-  workbox-webpack-plugin@6.6.0(supports-color@8.1.1)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))):
+  workbox-webpack-plugin@6.6.0(supports-color@8.1.1)(webpack@5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))):
     dependencies:
       fast-json-stable-stringify: 2.1.0
       pretty-bytes: 5.6.0
       upath: 1.2.0
-      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.6))
+      webpack: 5.111.0(postcss@8.5.28)(sharp@0.35.5(@types/node@26.6.12))
       webpack-sources: 1.4.3
       workbox-build: 6.6.0(supports-color@8.1.1)
     transitivePeerDependencies:
